@@ -1,4 +1,3 @@
-Markdown
 ---
 layout: post
 title: "Antigravity SDK or ADK? Choosing the right layer for your Python agent"
